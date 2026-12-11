@@ -9,8 +9,8 @@ The application uses a trained Logistic Regression model and
 provides an interactive interface built with Streamlit.
 
 ## Live Demo
-
-
+Heart Disease Prediction – Live Demo
+https://yashflick-heart-disease-prediction.streamlit.app/
 
 ## Project Overview
 
